@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Todo App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <h1>📋 Todo Manager</h1>
+
+            <button id="themeToggle">
+                🌙
+            </button>
+
+        </header>
+
+        <!-- Progress -->
+
+        <section class="progress-section">
+
+            <div class="progress-info">
+
+                <span id="taskCounter">
+                    0 Tasks
+                </span>
+
+                <span id="progressText">
+                    0%
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div id="progressFill"></div>
+
+            </div>
+
+        </section>
+
+        <!-- Form -->
+
+        <section class="task-form">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter task">
+
+            <input
+                type="datetime-local"
+                id="taskDate">
+
+            <select id="priority">
+
+                <option value="High">
+                    High
+                </option>
+
+                <option value="Medium">
+                    Medium
+                </option>
+
+                <option value="Low">
+                    Low
+                </option>
+
+            </select>
+
+            <select id="category">
+
+                <option value="Study">Study</option>
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+                <option value="Health">Health</option>
+                <option value="Shopping">Shopping</option>
+
+            </select>
+
+            <div class="custom-category">
+
+                <input
+                    type="text"
+                    id="customCategory"
+                    placeholder="New Category">
+
+                <button id="addCategory">
+                    Add Category
+                </button>
+
+            </div>
+
+            <button id="addTask">
+                Add Task
+            </button>
+
+        </section>
+
+        <!-- Search -->
+
+        <section class="controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search task...">
+
+            <select id="filter">
+
+                <option value="all">
+                    All
+                </option>
+
+                <option value="completed">
+                    Completed
+                </option>
+
+                <option value="pending">
+                    Pending
+                </option>
+
+            </select>
+
+        </section>
+
+        <!-- Task List -->
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
